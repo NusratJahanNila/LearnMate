@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners. Learn chords, strumming patterns, and simple songs in a fun and relaxed way.",
+    "image": "https://i.postimg.cc/MT2YcVRp/guitar-lessons.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers. Focus on fluency, pronunciation, and confidence.",
+    "image": "https://i.postimg.cc/3r6wGJYn/spoken-english.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Rina Das",
+    "providerEmail": "rina@skillswap.com",
+    "price": 15,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Morning yoga sessions to improve flexibility, reduce stress, and enhance mindfulness. Suitable for all age groups.",
+    "image": "https://i.postimg.cc/ZnDsCCpD/yoga-session.jpg",
+    "category": "Health & Fitness"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Web Development Bootcamp",
+    "providerName": "Imran Khan",
+    "providerEmail": "imran@skillswap.com",
+    "price": 25,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Hands-on training on HTML, CSS, JavaScript, and React. Build your first responsive website from scratch.",
+    "image": "https://i.postimg.cc/yNRWwYDY/web-development.jpg",
+    "category": "Technology"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Digital Art Workshop",
+    "providerName": "Maya Roy",
+    "providerEmail": "maya@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 5,
+    "description": "Learn digital painting techniques using Procreate and Photoshop. Perfect for beginners and intermediate artists.",
+    "image": "https://i.postimg.cc/26KQH5bB/digital-art.jpg",
+    "category": "Art & Design"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Cooking Traditional Dishes",
+    "providerName": "Farhan Ahmed",
+    "providerEmail": "farhan@skillswap.com",
+    "price": 12,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Master delicious homemade Bangladeshi dishes with simple techniques. Includes step-by-step cooking guidance.",
+    "image": "https://i.postimg.cc/Vv1SdJjk/cooking-class.jpg",
+    "category": "Cooking"
+  }
+]
