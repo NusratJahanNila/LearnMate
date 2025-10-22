@@ -3,8 +3,8 @@ import { Link, NavLink } from 'react-router';
 import logoImg from '../assets/logo.png'
 const Navbar = () => {
     const links=<>
-        <li><NavLink className={({isActive})=>isActive && 'underline text-[#3bb143]'} to='/'>Home</NavLink></li>
-        <li><NavLink className={({isActive})=>isActive && 'underline text-[#3bb143]'} to='/'>My Profile</NavLink></li>
+        <li><NavLink className={({isActive})=>isActive && 'underline text-green-700 font-bold'} to='/'>Home</NavLink></li>
+        <li><NavLink className={({isActive})=>isActive && 'underline text-green-700 font-bold'} to='/'>My Profile</NavLink></li>
     </>
     return (
         <div className="navbar  max-w-11/12 mx-auto">
@@ -29,6 +29,7 @@ const Navbar = () => {
             <div className="navbar-end flex gap-2">
                 <img src={logoImg} alt="user" className='w-10 h-10 rounded-[100%] border'/>
                 <a className="btn bg-[#3bb143] text-white">Login</a>
+                <a className="btn bg-[#3bb143] text-white">Signup</a>
             </div>
         </div>
     );

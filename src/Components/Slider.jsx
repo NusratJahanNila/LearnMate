@@ -8,7 +8,7 @@ const Slider = ({skills}) => {
 
   return (
     <div className="w-11/12 mx-auto pt-10">
-      <h2 className="text-3xl font-bold mb-6 text-[#3bb143]">
+      <h2 className="text-3xl font-bold text-center mb-6 text-green-700">
         Recommended Categories
       </h2>
 
