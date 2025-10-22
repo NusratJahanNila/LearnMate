@@ -8,7 +8,7 @@ const HomeLayout = () => {
             <header className='bg-base-100 shadow-sm'>
                 <Navbar></Navbar>
             </header>
-            <main>
+            <main className='bg-gray-100'>
                 <Outlet></Outlet>
             </main>
         </div>
