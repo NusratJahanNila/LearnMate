@@ -1,10 +1,42 @@
-import React, { useState } from 'react';
+import React, { use, useState } from 'react';
 import { FaEyeSlash } from 'react-icons/fa';
 import { FcGoogle } from 'react-icons/fc';
 import { IoMdEye } from 'react-icons/io';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
+import { AuthContext } from '../Components/AuthContext';
+import toast from 'react-hot-toast';
 
 const Login = () => {
+    // Navigate to home page
+    const navigate = useNavigate();
+
+
+    // AuthContext
+    const { setUser, googleSignIn, loginWithEmailPassword } = use(AuthContext);
+    // Login
+    const handleLogin=(e)=>{
+        e.preventDefault();
+        const from = e.target;
+        const email = from.email.value;
+        const password = from.password.value;
+        console.log({ email, password });
+
+        loginWithEmailPassword(email,password)
+        .then((result) => {
+                // Signed up 
+                const user = result.user;
+                console.log(user);
+                toast.success('Logged in Successfully!!')
+                navigate('/');
+            })
+            .catch((err) => {
+                const errorCode = err.code;
+                const errorMessage = err.message;
+                toast.error(errorCode, errorMessage);
+            });
+    }
+
+
     // Show Password
     const [showPassword, setShowPassword] = useState(false);
     // Show PAssword
@@ -12,15 +44,38 @@ const Login = () => {
         e.preventDefault();
         setShowPassword(!showPassword)
     }
+
+
+    // Signin with google
+    const handleGoogleSignIn = (e) => {
+        e.preventDefault();
+        googleSignIn()
+            .then((result) => {
+                const user = result.user;
+                setUser(user);
+                toast.success('Successfully sign in with google!');
+                navigate('/');
+            }).catch((error) => {
+                // Handle Errors here.
+                const errorCode = error.code;
+                const errorMessage = error.message;
+                toast.error(errorCode, errorMessage);
+            });
+    }
     return (
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
                     <h1 className="text-2xl font-bold text-center text-green-800">Login Here!</h1>
-                    <form>
+                    <form onSubmit={handleLogin}>
                         <fieldset className="fieldset">
                             <label className="label">Email</label>
-                            <input type="email" className="input" placeholder="Email" />
+                            <input
+                                name='email'
+                                type="email"
+                                className="input"
+                                placeholder="Email"
+                            />
                             {/* password */}
                             <div className="relative">
                                 <label className="label">Password</label>
@@ -40,7 +95,7 @@ const Login = () => {
                             <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Login </button>
                         </fieldset>
                     </form>
-                    <button className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">
+                    <button onClick={handleGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">
                         <FcGoogle />
                         Login with Google
                     </button>
