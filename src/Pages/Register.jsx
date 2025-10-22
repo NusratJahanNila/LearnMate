@@ -1,43 +1,121 @@
-import React from 'react';
+import React, { use, useState } from 'react';
 import { FcGoogle } from 'react-icons/fc';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
+import { AuthContext } from '../Components/AuthContext';
+import toast from 'react-hot-toast';
+import { IoMdEye } from 'react-icons/io';
+import { FaEyeSlash } from 'react-icons/fa';
 
 const Register = () => {
+    // Navigate to home page
+    const navigate=useNavigate();
+    console.log(navigate)
+    // Show Password
+    const [showPassword,setShowPassword]=useState(false);
+    // Error for password validation
+    const [error, setError] = useState('')
+    // AuthContext
+    const { createUser, setUser } = use(AuthContext);
+
+    const handleRegister = (e) => {
+        e.preventDefault();
+        const from = e.target;
+        const displayName = from.name.value;
+        const PhotoURL = from.photo.value;
+        const email = from.email.value;
+        const password = from.password.value;
+        console.log({ displayName, PhotoURL, email, password });
+        // Password VAlidation
+        const upperCaseValidation = /[A-Z]/;
+        const lowerCaseValidation = /[a-z]/;
+        const lengthValidation = /.{6,}/;
+        if (!upperCaseValidation.test(password)) {
+            setError('Password must contain at least one uppercase letter (A-Z).');
+            return;
+        }
+        else if (!lowerCaseValidation.test(password)) {
+            setError('Password must contain at least one lowercase letter (a-z).');
+            return;
+        }
+        else if (!lengthValidation.test(password)) {
+            setError('Password must be at least 6 characters long.');
+            return;
+        }
+        else {
+            setError('')
+        }
+        // Register
+        createUser(email, password)
+            .then((result) => {
+                // Signed up 
+                const user = result.user;
+                console.log(user);
+                setUser(user);
+                toast.success('User Registration Successfull!!')
+                navigate('/');
+            })
+            .catch((err) => {
+                const errorCode = err.code;
+                const errorMessage = err.message;
+                toast.error(errorCode, errorMessage);
+            });
+
+    }
+
+    // Show PAssword
+    const handleToggleShowPassword=(e)=>{
+        e.preventDefault();
+        setShowPassword(!showPassword)
+    }
     return (
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
                     <h1 className="text-2xl font-bold text-center text-green-800">Register Here!</h1>
-                    <form>
+                    <form onSubmit={handleRegister}>
                         <fieldset className="fieldset">
                             {/* Name */}
                             <label className="label">Email</label>
-                            <input 
-                            type="text" 
-                            className="input" 
-                            placeholder="Name" 
+                            <input
+                                name='name'
+                                type="text"
+                                className="input"
+                                placeholder="Name"
                             />
                             {/* PhotoURL */}
                             <label className="label">Email</label>
-                            <input 
-                            type="text" 
-                            className="input" 
-                            placeholder="Photo URL" 
+                            <input
+                                name='photo'
+                                type="text"
+                                className="input"
+                                placeholder="Photo URL"
                             />
                             {/* email */}
                             <label className="label">Email</label>
-                            <input 
-                            type="email" 
-                            className="input" 
-                            placeholder="Email" 
+                            <input
+                                name='email'
+                                type="email"
+                                className="input"
+                                placeholder="Email"
                             />
                             {/* password */}
-                            <label className="label">Password</label>
-                            <input 
-                            type="password" 
-                            className="input" 
-                            placeholder="Password"
-                             />
+                            <div className="relative">
+                                <label className="label">Password</label>
+                                <input
+                                    name='password'
+                                    type={showPassword? 'text':'password'}
+                                    className="input"
+                                    placeholder="Password"
+                                />
+                                <button
+                                 onClick={handleToggleShowPassword}
+                                 className="btn btn-xs absolute right-6 bottom-2">
+                                    {showPassword? <FaEyeSlash /> : <IoMdEye />}
+                                </button>
+                            </div>
+                            {
+                                error && <p className='text-red-600 text-sm'>{error}</p>
+                            }
                             <div><a className="link link-hover">Forgot password?</a></div>
                             <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Register </button>
                         </fieldset>
