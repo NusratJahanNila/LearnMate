@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../Components/Navbar';
 import { Outlet } from 'react-router';
 import Footer from '../Components/Footer';
+import { Toaster } from 'react-hot-toast';
 
 const HomeLayout = () => {
     return (
@@ -11,6 +12,7 @@ const HomeLayout = () => {
             </header>
             <main className='bg-gray-100'>
                 <Outlet></Outlet>
+                <Toaster />
             </main>
             <footer className='bg-base-300 text-base-content p-10'>
                 <Footer></Footer>

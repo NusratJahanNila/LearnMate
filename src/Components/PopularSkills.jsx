@@ -37,7 +37,7 @@ const PopularSkills = ({skills}) => {
                 Price : ${skill.price}
               </p>
 
-              <Link to={`/skill/${skill.skillId}`}>
+              <Link to={`/skillsDetails/${skill.skillId}`}>
                 <button className="w-full bg-green-600 text-white py-2 hover:bg-green-700 btn">
                   View Details
                 </button>
