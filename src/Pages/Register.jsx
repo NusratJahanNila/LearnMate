@@ -8,14 +8,14 @@ import { FaEyeSlash } from 'react-icons/fa';
 
 const Register = () => {
     // Navigate to home page
-    const navigate=useNavigate();
+    const navigate = useNavigate();
     console.log(navigate)
     // Show Password
-    const [showPassword,setShowPassword]=useState(false);
+    const [showPassword, setShowPassword] = useState(false);
     // Error for password validation
     const [error, setError] = useState('')
     // AuthContext
-    const { createUser, setUser } = use(AuthContext);
+    const { createUser, setUser, googleSignIn } = use(AuthContext);
 
     const handleRegister = (e) => {
         e.preventDefault();
@@ -63,9 +63,25 @@ const Register = () => {
     }
 
     // Show PAssword
-    const handleToggleShowPassword=(e)=>{
+    const handleToggleShowPassword = (e) => {
         e.preventDefault();
         setShowPassword(!showPassword)
+    }
+
+    const handleGoogleSignIn = (e) => {
+        e.preventDefault();
+        googleSignIn()
+            .then((result) => {
+                const user = result.user;
+                setUser(user);
+                toast.success('Successfully sign in with google!');
+                navigate('/');
+            }).catch((error) => {
+                // Handle Errors here.
+                const errorCode = error.code;
+                const errorMessage = error.message;
+                toast.error(errorCode, errorMessage);
+            });
     }
     return (
         <div className="hero bg-base-200 min-h-screen">
@@ -103,14 +119,14 @@ const Register = () => {
                                 <label className="label">Password</label>
                                 <input
                                     name='password'
-                                    type={showPassword? 'text':'password'}
+                                    type={showPassword ? 'text' : 'password'}
                                     className="input"
                                     placeholder="Password"
                                 />
                                 <button
-                                 onClick={handleToggleShowPassword}
-                                 className="btn btn-xs absolute right-6 bottom-2">
-                                    {showPassword? <FaEyeSlash /> : <IoMdEye />}
+                                    onClick={handleToggleShowPassword}
+                                    className="btn btn-xs absolute right-6 bottom-2">
+                                    {showPassword ? <FaEyeSlash /> : <IoMdEye />}
                                 </button>
                             </div>
                             {
@@ -120,7 +136,7 @@ const Register = () => {
                             <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Register </button>
                         </fieldset>
                     </form>
-                    <button className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">
+                    <button onClick={handleGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">
                         <FcGoogle />
                         Login with Google
                     </button>
