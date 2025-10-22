@@ -3,6 +3,7 @@ import Slider from '../Components/Slider';
 import useSkills from '../Components/useSkills';
 import PopularSkills from '../Components/PopularSkills';
 import TopProvider from '../Components/TopProvider';
+import HowItWorks from '../Components/HowItWorks';
 
 const Home = () => {
     const {skills}=useSkills();
@@ -12,6 +13,7 @@ const Home = () => {
             <Slider skills={skills}></Slider>
             <PopularSkills skills={skills} ></PopularSkills>
             <TopProvider skills={skills}></TopProvider>
+            <HowItWorks></HowItWorks>
         </div>
     );
 };
