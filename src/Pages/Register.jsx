@@ -15,16 +15,16 @@ const Register = () => {
     // Error for password validation
     const [error, setError] = useState('')
     // AuthContext
-    const { createUser, setUser, googleSignIn } = use(AuthContext);
+    const { createUser, setUser, googleSignIn ,upderUser} = use(AuthContext);
 
     const handleRegister = (e) => {
         e.preventDefault();
         const from = e.target;
         const displayName = from.name.value;
-        const PhotoURL = from.photo.value;
+        const photoURL = from.photo.value;
         const email = from.email.value;
         const password = from.password.value;
-        console.log({ displayName, PhotoURL, email, password });
+        console.log({ displayName, photoURL, email, password });
         // Password VAlidation
         const upperCaseValidation = /[A-Z]/;
         const lowerCaseValidation = /[a-z]/;
@@ -49,8 +49,15 @@ const Register = () => {
             .then((result) => {
                 // Signed up 
                 const user = result.user;
-                console.log(user);
-                setUser(user);
+                // Update User
+                upderUser({ displayName, photoURL })
+                    .then(() => {
+                        setUser({ ...user, displayName, photoURL });
+                    })
+                    .catch((err) => {
+                        console.log(err);
+                        setUser(user);
+                    });
                 toast.success('User Registration Successfull!!')
                 navigate('/');
             })

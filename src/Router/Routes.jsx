@@ -6,6 +6,7 @@ import SkillDetails from "../Pages/SkillDetails";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import Profile from "../Pages/Profile";
+import UpdateProfile from "../Pages/UpdateProfile";
 
 const router = createBrowserRouter([
   {
@@ -37,6 +38,10 @@ const router = createBrowserRouter([
       {
         path:'/auth/register',
         element:<Register></Register>
+      },
+      {
+        path:'/auth/updateUser',
+        element:<UpdateProfile></UpdateProfile>
       },
     ]
   },

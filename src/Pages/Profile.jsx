@@ -23,7 +23,7 @@ const Profile = () => {
                         <p className="py-3 text-gray-500">
                             {user.email}
                         </p>
-                        <Link><button className="btn bg-green-700 text-white w-ful hover:bg-green-800">Update Profile</button></Link>
+                        <Link to='/auth/updateUser'><button className="btn bg-green-700 text-white w-ful hover:bg-green-800">Update Profile</button></Link>
                     </div>
                 </div>
             </div>
