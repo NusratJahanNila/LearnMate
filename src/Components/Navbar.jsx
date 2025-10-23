@@ -8,7 +8,7 @@ const Navbar = () => {
     // AuthContext
     const { user, logout,setUser } = use(AuthContext);
     // console.log(user);
-    
+
     // LogOut Function
     const handleLogout = (e) => {
         e.preventDefault();
@@ -25,7 +25,7 @@ const Navbar = () => {
     // Navlinks
     const links = <>
         <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/'>Home</NavLink></li>
-        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/profilLink'>My Profile</NavLink></li>
+        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/profile'>My Profile</NavLink></li>
     </>
 
     return (
