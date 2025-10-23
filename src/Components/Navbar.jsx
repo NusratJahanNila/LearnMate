@@ -1,11 +1,33 @@
-import React from 'react';
+import React, { use, } from 'react';
 import { Link, NavLink } from 'react-router';
 import logoImg from '../assets/logo.png'
+import { AuthContext } from './AuthContext';
+import toast from 'react-hot-toast';
 const Navbar = () => {
-    const links=<>
-        <li><NavLink className={({isActive})=>isActive && 'underline text-green-700 font-bold'} to='/'>Home</NavLink></li>
-        <li><NavLink className={({isActive})=>isActive && 'underline text-green-700 font-bold'} to='/profilLink'>My Profile</NavLink></li>
+
+    // AuthContext
+    const { user, logout,setUser } = use(AuthContext);
+    // console.log(user);
+    
+    // LogOut Function
+    const handleLogout = (e) => {
+        e.preventDefault();
+        // Logout
+        logout()
+            .then(() => {
+                setUser(null)
+                toast.success('Logged out successfully!!')
+            }).catch((error) => {
+                toast.error(error.code)
+            });
+    }
+
+    // Navlinks
+    const links = <>
+        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/'>Home</NavLink></li>
+        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/profilLink'>My Profile</NavLink></li>
     </>
+
     return (
         <div className="navbar  max-w-11/12 mx-auto">
             <div className="navbar-start">
@@ -16,7 +38,7 @@ const Navbar = () => {
                     <ul
                         tabIndex="-1"
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                       {links}
+                        {links}
                     </ul>
                 </div>
                 <Link><img src={logoImg} alt="logo" className='w-15 ' /></Link>
@@ -26,10 +48,33 @@ const Navbar = () => {
                     {links}
                 </ul>
             </div>
-            <div className="navbar-end flex gap-2">
-                <img src={logoImg} alt="user" className='w-10 h-10 rounded-[100%] border'/>
-                <Link to='/auth/login' className="btn bg-[#3bb143] text-white">Login</Link>
-                <Link to='/auth/register' className="btn bg-[#3bb143] text-white">Register </Link>
+            <div className="navbar-end ">
+                {
+                    user ?
+                        <div className='flex gap-2'>
+                            <div className="">
+                                <div className="tooltip tooltip-bottom">
+                                    <img
+                                        src={user.photoURL || ''}
+                                        alt="user"
+                                        className='w-10 h-10 rounded-[100%] border border-gray-300' />
+                                    <div className="tooltip-content ">
+                                        <div className="animate-bounce text-white  text-xl">{user.displayName}</div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <button onClick={handleLogout} className="btn bg-[#3bb143] text-white">Logout</button>
+                        </div>
+                        :
+                        <div className='flex gap-2'>
+                            <Link to='/auth/login' className="btn bg-[#3bb143] text-white">Login</Link>
+                            <Link to='/auth/register' className="btn bg-[#3bb143] text-white">Register </Link>
+                        </div>
+                }
+
+
             </div>
         </div>
     );

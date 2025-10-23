@@ -2,14 +2,15 @@ import React, { use, useState } from 'react';
 import { FaEyeSlash } from 'react-icons/fa';
 import { FcGoogle } from 'react-icons/fc';
 import { IoMdEye } from 'react-icons/io';
-import { Link, useNavigate } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Components/AuthContext';
 import toast from 'react-hot-toast';
 
 const Login = () => {
     // Navigate to home page
     const navigate = useNavigate();
-
+    const location=useLocation();
+    console.log(location);
 
     // AuthContext
     const { setUser, googleSignIn, loginWithEmailPassword } = use(AuthContext);
@@ -27,7 +28,7 @@ const Login = () => {
                 const user = result.user;
                 console.log(user);
                 toast.success('Logged in Successfully!!')
-                navigate('/');
+                navigate(`${location.state? location.state : '/'}`);
             })
             .catch((err) => {
                 const errorCode = err.code;
