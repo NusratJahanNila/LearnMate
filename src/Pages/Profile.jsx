@@ -9,7 +9,7 @@ const Profile = () => {
     console.log(user)
     return (
         <div className='bg-gray-100 py-15'>
-            <div className="hero bg-base-100 w-80  lg:w-5/12 mx-auto  shadow-sm rounded-lg lg:h-50">
+            <div className="hero bg-green-50 w-80  lg:w-5/12 mx-auto  shadow-sm rounded-lg lg:h-50">
                 <div className="hero-content flex-col lg:gap-15 lg:flex-row">
                     {
                         user.photoURL && <img
