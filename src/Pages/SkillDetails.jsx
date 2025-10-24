@@ -4,7 +4,7 @@ import SkillDetailsCard from '../Components/SkillDetailsCard';
 
 const SkillDetails = () => {
     const {skills}=useSkills();
-    console.log(skills);
+    // console.log(skills);
     return (
         <div className='max-w-11/12 mx-auto  '>
             <div className=''>

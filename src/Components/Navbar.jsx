@@ -3,10 +3,11 @@ import { Link, NavLink } from 'react-router';
 import logoImg from '../assets/logo.png'
 import { AuthContext } from './AuthContext';
 import toast from 'react-hot-toast';
+import { BounceLoader } from "react-spinners";
 const Navbar = () => {
 
     // AuthContext
-    const { user, logout,setUser } = use(AuthContext);
+    const { user, logout,setUser ,loading} = use(AuthContext);
     // console.log(user);
 
     // LogOut Function
@@ -49,7 +50,7 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end ">
-                {
+                {loading? <BounceLoader color='green' />:  
                     user ?
                         <div className='flex gap-2'>
                             <div className="">

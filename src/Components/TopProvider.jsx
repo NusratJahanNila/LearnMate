@@ -2,7 +2,7 @@ import React from 'react';
 import { FaStar } from 'react-icons/fa';
 
 const TopProvider = ({skills}) => {
-    console.log(skills);
+    // console.log(skills);
     return (
         <div className='w-11/12 mx-auto py-15'>
             <h2 className="text-3xl font-bold text-center mb-10 text-green-700">

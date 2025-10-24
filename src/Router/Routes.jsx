@@ -8,6 +8,7 @@ import Register from "../Pages/Register";
 import Profile from "../Pages/Profile";
 import UpdateProfile from "../Pages/UpdateProfile";
 import ForgetPassword from "../Pages/ForgetPassword";
+import PrivateRoute from "../Provider/PrivateRoute";
 
 const router = createBrowserRouter([
   {
@@ -20,11 +21,15 @@ const router = createBrowserRouter([
         },
         {
             path:'/skillsDetails/:id',
-            element:<SkillDetails></SkillDetails>,
+            element:<PrivateRoute>
+              <SkillDetails></SkillDetails>
+            </PrivateRoute>,
         },
         {
             path:'/profile',
-            element:<Profile></Profile>,
+            element:<PrivateRoute>
+              <Profile></Profile>
+            </PrivateRoute>,
         }
     ]
   },

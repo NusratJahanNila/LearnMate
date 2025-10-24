@@ -9,12 +9,18 @@ const AuthProvider = ({children}) => {
     const [user,setUser]=useState(null);
     // get email
     const [email,setEmail]=useState(null);
+    // Loading
+    const [loading,setLoading]=useState(true);
+
+    console.log(user,loading)
 // Register
     const createUser=(email,password)=>{
+        setLoading(true);
         return createUserWithEmailAndPassword(auth,email,password);
     }
 // Login 
     const loginWithEmailPassword=(email,password)=>{
+        setLoading(true);
         return signInWithEmailAndPassword(auth, email, password);
     }
 // Google signin
@@ -37,6 +43,7 @@ const AuthProvider = ({children}) => {
     useEffect(()=>{
         const unsubscribe=onAuthStateChanged(auth,(currentUser)=>{
             setUser(currentUser);
+            setLoading(false);
         })
         return ()=>{
             unsubscribe();
@@ -54,6 +61,8 @@ const AuthProvider = ({children}) => {
         passwordReset,
         email,
         setEmail,
+        loading,
+        setLoading,
     }
 
     return <AuthContext value={authData}>
