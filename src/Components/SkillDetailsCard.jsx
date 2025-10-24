@@ -1,6 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import { useParams } from 'react-router';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+
 
 const SkillDetailsCard = ({ skills }) => {
     const [skill, setSkill] = useState({});
@@ -20,6 +23,15 @@ const SkillDetailsCard = ({ skills }) => {
         e.target.email.value='';
 
     }
+
+    // animation
+        useEffect(() => {
+                AOS.init({
+                    duration: 1000, 
+                    offset: 100,
+                    once: true,
+                });
+            }, []);
     return (
         <div className='w-11/12 mx-auto py-15'>
             {
@@ -30,38 +42,39 @@ const SkillDetailsCard = ({ skills }) => {
                                 src={skill.image}
                                 alt={skill.skillName}
                                 className="w-50 object-cover rounded-xl"
+                                data-aos='fade-down'
                             />
                         </div>
 
                         <div className="space-y-3 mt-3">
-                            <h2 className="text-3xl font-bold text-green-800">
+                            <h2 className="text-3xl font-bold text-green-800" data-aos="fade-up" data-aos-delay="100">
                                 {skill.skillName}
                             </h2>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700" data-aos="fade-up" data-aos-delay="100">
                                 <span className="font-semibold">Category:</span> {skill.category}
                             </p>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700" data-aos="fade-up" data-aos-delay="100">
                                 <span className="font-semibold">Provider:</span> {skill.providerName}
                             </p>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700" data-aos="fade-up" data-aos-delay="100">
                                 <span className="font-semibold">Email:</span> {skill.providerEmail}
                             </p>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700" data-aos="fade-up" data-aos-delay="100">
                                 <span className="font-semibold">Rating:</span> ⭐ {skill.rating}
                             </p>
-                            <p className="text-gray-700">
+                            <p className="text-gray-700" data-aos="fade-up" data-aos-delay="100">
                                 <span className="font-semibold">Slots Available:</span>{" "}
                                 {skill.slotsAvailable}
                             </p>
-                            <p className="text-gray-700  font-semibold">
+                            <p className="text-gray-700  font-semibold" data-aos="fade-up" data-aos-delay="100">
                                 Price: <span>${skill.price}</span> 
                             </p>
-                            <p className="text-gray-600 font-semibold">Description: <span className='font-normal'>{skill.description}</span></p>
+                            <p className="text-gray-600 font-semibold" data-aos="fade-up" data-aos-delay="100">Description: <span className='font-normal'>{skill.description}</span></p>
                         </div>
                     </div>
 
 
-                    <div className="bg-green-50 mt-12 p-8 rounded-2xl shadow-md">
+                    <div className="bg-green-50 mt-12 p-8 rounded-2xl shadow-md" data-aos="fade-right" data-aos-delay="100">
                         <h3 className="text-2xl font-semibold text-green-800 mb-5 text-center">
                             Book a Session
                         </h3>

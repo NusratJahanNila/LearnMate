@@ -1,7 +1,7 @@
 [
   {
     "skillId": 1,
-    "skillName": "Beginner Guitar Lessons",
+    "skillName": " Guitar Lessons",
     "providerName": "Alex Martin",
     "providerEmail": "alex@skillswap.com",
     "price": 20,
@@ -13,7 +13,7 @@
   },
   {
     "skillId": 2,
-    "skillName": "Spoken English Practice",
+    "skillName": "Spoken English ",
     "providerName": "Sara Hossain",
     "providerEmail": "sara@skillswap.com",
     "price": 10,
@@ -25,19 +25,7 @@
   },
   {
     "skillId": 3,
-    "skillName": "Yoga for Beginners",
-    "providerName": "Rina Das",
-    "providerEmail": "rina@skillswap.com",
-    "price": 15,
-    "rating": 4.9,
-    "slotsAvailable": 4,
-    "description": "Morning yoga sessions to improve flexibility, reduce stress, and enhance mindfulness. Suitable for all age groups.",
-    "image": "https://i.ibb.co.com/Tx8t4dKP/yoga.png",
-    "category": "Health & Fitness"
-  },
-  {
-    "skillId": 4,
-    "skillName": "Web Development Bootcamp",
+    "skillName": "Web Development",
     "providerName": "Imran Khan",
     "providerEmail": "imran@skillswap.com",
     "price": 25,
@@ -48,7 +36,7 @@
     "category": "Technology"
   },
   {
-    "skillId": 5,
+    "skillId": 4,
     "skillName": "Digital Art Workshop",
     "providerName": "Maya Roy",
     "providerEmail": "maya@skillswap.com",
@@ -60,20 +48,8 @@
     "category": "Art & Design"
   },
   {
-    "skillId": 6,
-    "skillName": "Cooking Traditional Dishes",
-    "providerName": "Farhan Ahmed",
-    "providerEmail": "farhan@skillswap.com",
-    "price": 12,
-    "rating": 4.9,
-    "slotsAvailable": 2,
-    "description": "Master delicious homemade Bangladeshi dishes with simple techniques. Includes step-by-step cooking guidance.",
-    "image": "https://i.ibb.co.com/FqhqwhsR/traditional-dish.jpg",
-    "category": "Cooking"
-  },
-  {
-    "skillId": 7,
-    "skillName": "Basic Photography Skills",
+    "skillId": 5,
+    "skillName": "Basic Photography ",
     "providerName": "Nafisa Rahman",
     "providerEmail": "nafisa@skillswap.com",
     "price": 14,
@@ -84,8 +60,8 @@
     "category": "Photography"
   },
   {
-    "skillId": 8,
-    "skillName": "Mobile App Design with Figma",
+    "skillId": 6,
+    "skillName": "Mobile App Design",
     "providerName": "Tanvir Islam",
     "providerEmail": "tanvir@skillswap.com",
     "price": 22,
@@ -96,32 +72,8 @@
     "category": "Design & Technology"
   },
   {
-    "skillId": 9,
-    "skillName": "Public Speaking Confidence",
-    "providerName": "John Milton",
-    "providerEmail": "john@skillswap.com",
-    "price": 16,
-    "rating": 4.5,
-    "slotsAvailable": 6,
-    "description": "Improve your presentation skills, body language, and confidence while speaking in front of audiences.",
-    "image": "https://i.ibb.co.com/0R0rKkHR/public-speaking.jpg",
-    "category": "Personal Development"
-  },
-  {
-    "skillId": 10,
-    "skillName": "Basic Graphic Design with Canva",
-    "providerName": "Priya Sen",
-    "providerEmail": "priya@skillswap.com",
-    "price": 8,
-    "rating": 4.4,
-    "slotsAvailable": 7,
-    "description": "Learn to create posters, logos, and social media designs easily using Canva. No prior design experience needed.",
-    "image": "https://i.ibb.co.com/VYJMF8xS/graphic-design.webp",
-    "category": "Design"
-  },
-  {
-    "skillId": 11,
-    "skillName": "Freelancing 101: Get Started Online",
+    "skillId": 7,
+    "skillName": "Freelancing 101",
     "providerName": "Sajid Hossain",
     "providerEmail": "sajid@skillswap.com",
     "price": 15,
@@ -132,8 +84,8 @@
     "category": "Career Development"
   },
   {
-    "skillId": 12,
-    "skillName": "Creative Writing Workshop",
+    "skillId": 8,
+    "skillName": "Creative Writing",
     "providerName": "Meher Afroz",
     "providerEmail": "meher@skillswap.com",
     "price": 12,

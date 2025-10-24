@@ -16,7 +16,7 @@ const Home = () => {
     return (
         <div>
             <Slider skills={skills}></Slider>
-            <PopularSkills skills={skills} ></PopularSkills>
+            <PopularSkills skills={skills}></PopularSkills>
             <TopProvider skills={skills}></TopProvider>
             <HowItWorks></HowItWorks>
             <WhyLearnmate></WhyLearnmate>

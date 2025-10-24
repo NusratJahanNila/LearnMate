@@ -1,5 +1,4 @@
 import React, { use } from 'react';
-import Login from '../Pages/Login';
 import Navbar from '../Components/Navbar';
 import { Outlet } from 'react-router';
 import { Toaster } from 'react-hot-toast';
