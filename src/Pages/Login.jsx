@@ -77,7 +77,7 @@ const Login = () => {
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
-                    <h1 className="text-2xl font-bold text-center text-green-800">Login Here!</h1>
+                    <h1 className="text-2xl font-bold text-center text-blue-900">Login Here!</h1>
                     <form onSubmit={handleLogin}>
                         <fieldset className="fieldset">
                             {/* Email */}
@@ -105,14 +105,14 @@ const Login = () => {
                                 </button>
                             </div>
                             <Link to='/auth/forgetPassword' onClick={handleForgetPassword} className="link link-hover">Forgot password?</Link>
-                            <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Login </button>
+                            <button className="bg-blue-900 text-white  font-semibold hover:bg-blue-800 btn">Login </button>
                         </fieldset>
                     </form>
                     <button onClick={handleGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">
                         <FcGoogle />
                         Login with Google
                     </button>
-                    <p className='text-center'>Don't have an account? <Link to='/auth/register' className='text-green-800 hover:underline'>Register</Link></p>
+                    <p className='text-center'>Don't have an account? <Link to='/auth/register' className='text-blue-900 hover:underline font-semibold'>Register</Link></p>
                 </div>
             </div>
         </div>

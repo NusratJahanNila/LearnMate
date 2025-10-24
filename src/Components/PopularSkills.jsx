@@ -17,7 +17,7 @@ const PopularSkills = ({ skills }) => {
 
   return (
     <section className="w-11/12 mx-auto py-15">
-      <h2 className="text-3xl font-bold text-center text-green-700" data-aos="fade-down">
+      <h2 className="text-3xl font-bold text-center text-blue-900" data-aos="fade-down">
         Popular Skills
       </h2>
       <p className="text-center my-5 text-gray-500" data-aos="fade-up">Explore the most in-demand skills in your area — handpicked from top-rated providers.<br></br>
@@ -41,7 +41,7 @@ const PopularSkills = ({ skills }) => {
               </h3>
 
               <div className="flex justify-between items-center" >
-                <p className="text-lg font-bold text-green-700">
+                <p className="text-lg font-bold text-blue-900">
                   Price : ${skill.price}
                 </p>
 
@@ -54,7 +54,7 @@ const PopularSkills = ({ skills }) => {
               </div>
 
               <Link to={`/skillsDetails/${skill.skillId}`}>
-                <button className="w-full bg-green-600 text-white py-2 hover:bg-green-700 btn">
+                <button className="w-full bg-blue-900 text-white py-2 hover:bg-blue-900 btn">
                   View Details
                 </button>
               </Link>

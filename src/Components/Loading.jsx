@@ -3,7 +3,7 @@ import { RiseLoader } from "react-spinners";
 const Loading = () => {
     return (
         <div className='min-h-screen flex justify-center items-center'>
-            <RiseLoader  color='green'/>
+            <RiseLoader  color='blue'/>
         </div>
     );
 };

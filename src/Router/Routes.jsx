@@ -9,11 +9,13 @@ import Profile from "../Pages/Profile";
 import UpdateProfile from "../Pages/UpdateProfile";
 import ForgetPassword from "../Pages/ForgetPassword";
 import PrivateRoute from "../Provider/PrivateRoute";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <HomeLayout></HomeLayout>,
+    errorElement:<ErrorPage></ErrorPage>,
     children:[
         {
             path:'/',
@@ -36,6 +38,7 @@ const router = createBrowserRouter([
   {
     path: "/auth",
     element: <AuthLayout></AuthLayout>,
+    errorElement:<ErrorPage></ErrorPage>,
     children:[
       {
         path:'/auth/login',

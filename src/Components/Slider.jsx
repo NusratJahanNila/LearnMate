@@ -7,8 +7,8 @@ import "swiper/css/pagination";
 const Slider = ({skills}) => {
 
   return (
-    <div className="w-11/12 mx-auto pt-10">
-      <h2 className="text-3xl font-bold text-center mb-6 text-green-700">
+    <div className="w-11/12 mx-auto p-10 bg-blue-50 rounded-lg">
+      <h2 className="text-3xl font-bold text-center mb-6 text-blue-900">
         Recommended Categories
       </h2>
 

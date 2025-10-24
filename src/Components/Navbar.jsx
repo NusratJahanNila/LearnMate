@@ -25,8 +25,8 @@ const Navbar = () => {
 
     // Navlinks
     const links = <>
-        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/'>Home</NavLink></li>
-        <li><NavLink className={({ isActive }) => isActive && 'underline text-green-700 font-bold'} to='/profile'>My Profile</NavLink></li>
+        <li><NavLink className={({ isActive }) => isActive && 'underline text-blue-900 font-bold'} to='/'>Home</NavLink></li>
+        <li><NavLink className={({ isActive }) => isActive && 'underline text-blue-900 font-bold'} to='/profile'>My Profile</NavLink></li>
     </>
 
     return (
@@ -50,7 +50,7 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end ">
-                {loading? <BounceLoader color='green' />:  
+                {loading? <BounceLoader color='blue' />:  
                     user ?
                         <div className='flex gap-2'>
                             <div className="">
@@ -66,12 +66,12 @@ const Navbar = () => {
                                 </div>
                             </div>
 
-                            <button onClick={handleLogout} className="btn bg-[#3bb143] text-white">Logout</button>
+                            <button onClick={handleLogout} className="btn bg-blue-900 hover:bg-blue-800 text-white">Logout</button>
                         </div>
                         :
                         <div className='flex gap-2'>
-                            <Link to='/auth/login' className="btn bg-[#3bb143] text-white">Login</Link>
-                            <Link to='/auth/register' className="btn bg-[#3bb143] text-white">Register </Link>
+                            <Link to='/auth/login' className="btn bg-blue-900 hover:bg-blue-800 text-white">Login</Link>
+                            <Link to='/auth/register' className="btn bg-blue-900 hover:bg-blue-800 text-white">Register </Link>
                         </div>
                 }
 

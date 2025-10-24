@@ -17,7 +17,7 @@ const HowItWorks = () => {
 
     return (
         <div className="w-11/12 mx-auto pb-15">
-            <h2 className="text-3xl font-bold text-center mb-3 text-green-700" data-aos="fade-down">How It Works</h2>
+            <h2 className="text-3xl font-bold text-center mb-3 " data-aos="fade-down"><span className='text-blue-700'>How</span> It Works</h2>
 
             <p className='text-center mb-5 text-gray-500' data-aos="fade-up" >
                 LearnMate makes learning and teaching easier than ever.<br />
@@ -28,7 +28,7 @@ const HowItWorks = () => {
                 <div className="card card-border bg-base-100 w-full" data-aos="fade-up">
                     <div className="card-body">
                         <div className="mx-auto">
-                            <FaMagnifyingGlass className='text-green-600 text-4xl mb-3' />
+                            <FaMagnifyingGlass className='text-blue-900 text-4xl mb-3' />
                         </div>
                         <h2 className="font-bold text-center text-2xl">Browse Skills</h2>
                         <p className='text-gray-500'>
@@ -41,7 +41,7 @@ const HowItWorks = () => {
                     className="card card-border bg-base-100 w-full" data-aos="fade-up" data-aos-delay="100">
                     <div className="card-body">
                         <div className="mx-auto">
-                            <FaUserCheck className='text-green-600 text-4xl mb-3'/>
+                            <FaUserCheck className='text-blue-900 text-4xl mb-3'/>
                         </div>
                         <h2 className="font-bold text-center text-2xl">Create an Account</h2>
                         <p className='text-gray-500'>
@@ -53,10 +53,10 @@ const HowItWorks = () => {
                 <div className="card card-border bg-base-100 w-full" data-aos="fade-up" data-aos-delay="200">
                     <div className="card-body">
                         <div className="mx-auto">
-                            <CgNotes className='text-green-600 text-4xl mb-3' />
+                            <CgNotes className='text-blue-900 text-4xl mb-3' />
                         </div>
                         <h2 className="font-bold text-center text-2xl">View Details</h2>
-                        <p className='text-gray-500'>
+                        <p className='text-gray-500-blue'>
                             Check skill descriptions, provider information, ratings, and pricing before making your decision.
                         </p>
                     </div>
@@ -65,7 +65,7 @@ const HowItWorks = () => {
                 <div className="card card-border bg-base-100 w-full" data-aos="fade-up" data-aos-delay="300">
                     <div className="card-body">
                         <div className="mx-auto">
-                            <FaCalendarAlt className='text-green-600 text-4xl mb-3' />
+                            <FaCalendarAlt className='text-blue-900 text-4xl mb-3' />
                         </div>
                         <h2 className="font-bold text-center text-2xl">Book a Session</h2>
                         <p className='text-gray-500'>

@@ -17,11 +17,11 @@ const TopProvider = () => {
 
 
   return (
-    <section className="w-11/12 mx-auto my-10 bg-green-50 rounded-2xl p-10">
+    <section className="w-11/12 mx-auto my-10 bg-blue-50 rounded-2xl p-10">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         <div data-aos="fade-right">
           <h2 className="text-3xl font-bold mb-4">
-            👨🏻‍💼 Our Top <span className="text-green-800 ">Contributors</span>
+            👨🏻‍💼 Our Top <span className="text-blue-900 ">Contributors</span>
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
             Meet some of the amazing individuals who make our learning community
@@ -37,7 +37,7 @@ const TopProvider = () => {
               <img
                 src={alexImg}
                 alt=''
-                className="w-16 h-16 object-cover rounded-full border-2 border-green-600"
+                className="w-16 h-16 object-cover rounded-full border-2 border-blue-900"
               />
               <div>
                 <h3 className="font-semibold text-lg text-gray-800">
@@ -52,7 +52,7 @@ const TopProvider = () => {
               <img
                 src={rinaImg}
                 alt=''
-                className="w-16 h-16 object-cover rounded-full border-2 border-green-600"
+                className="w-16 h-16 object-cover rounded-full border-2 border-blue-900"
               />
               <div>
                 <h3 className="font-semibold text-lg text-gray-800">
@@ -67,7 +67,7 @@ const TopProvider = () => {
               <img
                 src={imranImg}
                 alt=''
-                className="w-16 h-16 object-cover rounded-full border-2 border-green-600"
+                className="w-16 h-16 object-cover rounded-full border-2 border-blue-900"
               />
               <div>
                 <h3 className="font-semibold text-lg text-gray-800">
@@ -82,9 +82,9 @@ const TopProvider = () => {
               <img
                 src={mayaImg}
                 alt=''
-                className="w-16 h-16 object-cover rounded-full border-2 border-green-600"
-              />
-              <div>
+                className="w-16 h-16 object-cover rounded-full border-2 border-blue-900"></img>
+              
+             <div>
                 <h3 className="font-semibold text-lg text-gray-800">
                   Maya
                 </h3>

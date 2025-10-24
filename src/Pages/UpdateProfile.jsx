@@ -30,9 +30,9 @@ const UpdateProfile = () => {
     }
     return (
         <div className="hero bg-base-200 min-h-screen">
-            <div className="card bg-green-50 w-full max-w-sm shrink-0 shadow-2xl">
+            <div className="card  w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
-                    <h1 className="text-2xl font-bold text-center text-green-800">Update Profile</h1>
+                    <h1 className="text-2xl font-bold text-center text-blue-800">Update Profile</h1>
                     <form onSubmit={handleUpdateUser}>
                         <fieldset className="fieldset">
                             {/* Name */}
@@ -51,7 +51,7 @@ const UpdateProfile = () => {
                                 placeholder="Photo URL"
                                 className="w-full border border-gray-300 rounded-lg p-3 "
                             />
-                            <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Update </button>
+                            <button className="bg-blue-600 text-white  font-semibold hover:bg-blue-700 btn">Update </button>
                         </fieldset>
                     </form>
                 </div>

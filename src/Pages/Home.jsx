@@ -14,8 +14,10 @@ const Home = () => {
         return <Loading></Loading>
     }
     return (
-        <div>
-            <Slider skills={skills}></Slider>
+        <div className=''>
+            <div className="bg-gray-100 pt-10">
+                <Slider skills={skills}></Slider>
+            </div>
             <PopularSkills skills={skills}></PopularSkills>
             <TopProvider skills={skills}></TopProvider>
             <HowItWorks></HowItWorks>

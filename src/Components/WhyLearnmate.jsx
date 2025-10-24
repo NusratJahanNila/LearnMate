@@ -14,9 +14,9 @@ const WhyLearnmate = () => {
 
 
     return (
-        <div className="w-11/12 mx-auto p-10 bg-green-50 rounded-lg">
+        <div className="w-11/12 mx-auto p-10 bg-blue-50 rounded-lg">
             <h2 className="text-3xl font-bold text-center mb-3  " data-aos="fade-down">
-            <span className='text-green-700'>Why</span> Choose LearnMate?
+            <span className='text-blue-900'>Why</span> Choose LearnMate?
             </h2>
             <p className='text-center mb-5 text-gray-500' data-aos="fade-up">LearnMate is built to empower your growth by connecting passionate learners and skilled providers within your community. Whether you're learning something new or sharing your expertise, we make skill exchange easy, safe, and affordable for everyone.</p>
 
