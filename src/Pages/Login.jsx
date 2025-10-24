@@ -1,4 +1,4 @@
-import React, { use, useState } from 'react';
+import React, { use, useRef, useState } from 'react';
 import { FaEyeSlash } from 'react-icons/fa';
 import { FcGoogle } from 'react-icons/fc';
 import { IoMdEye } from 'react-icons/io';
@@ -7,20 +7,27 @@ import { AuthContext } from '../Components/AuthContext';
 import toast from 'react-hot-toast';
 
 const Login = () => {
+    // Show Password
+    const [showPassword, setShowPassword] = useState(false);
+    
+
     // Navigate to home page
     const navigate = useNavigate();
     const location=useLocation();
-    console.log(location);
+    // console.log(location);
+
+    // Email reference
+    const emailRef=useRef();
 
     // AuthContext
-    const { setUser, googleSignIn, loginWithEmailPassword } = use(AuthContext);
+    const { setUser, googleSignIn, loginWithEmailPassword ,setEmail} = use(AuthContext);
     // Login
     const handleLogin=(e)=>{
         e.preventDefault();
         const from = e.target;
         const email = from.email.value;
         const password = from.password.value;
-        console.log({ email, password });
+        // console.log({ email, password });
 
         loginWithEmailPassword(email,password)
         .then((result) => {
@@ -36,16 +43,12 @@ const Login = () => {
                 toast.error(errorCode, errorMessage);
             });
     }
-
-
-    // Show Password
-    const [showPassword, setShowPassword] = useState(false);
+    
     // Show PAssword
     const handleToggleShowPassword = (e) => {
         e.preventDefault();
         setShowPassword(!showPassword)
     }
-
 
     // Signin with google
     const handleGoogleSignIn = (e) => {
@@ -63,6 +66,13 @@ const Login = () => {
                 toast.error(errorCode, errorMessage);
             });
     }
+
+    // forget password
+    const handleForgetPassword=()=>{
+        // console.log('Forget password clicked',emailRef.current.value)
+        const emailInfo=emailRef.current.value;
+        setEmail(emailInfo);
+    }
     return (
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
@@ -70,12 +80,14 @@ const Login = () => {
                     <h1 className="text-2xl font-bold text-center text-green-800">Login Here!</h1>
                     <form onSubmit={handleLogin}>
                         <fieldset className="fieldset">
+                            {/* Email */}
                             <label className="label">Email</label>
                             <input
                                 name='email'
                                 type="email"
                                 className="input"
                                 placeholder="Email"
+                                ref={emailRef}
                             />
                             {/* password */}
                             <div className="relative">
@@ -92,7 +104,7 @@ const Login = () => {
                                     {showPassword ? <FaEyeSlash /> : <IoMdEye />}
                                 </button>
                             </div>
-                            <div><a className="link link-hover">Forgot password?</a></div>
+                            <Link to='/auth/forgetPassword' onClick={handleForgetPassword} className="link link-hover">Forgot password?</Link>
                             <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Login </button>
                         </fieldset>
                     </form>

@@ -7,6 +7,7 @@ import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import Profile from "../Pages/Profile";
 import UpdateProfile from "../Pages/UpdateProfile";
+import ForgetPassword from "../Pages/ForgetPassword";
 
 const router = createBrowserRouter([
   {
@@ -42,6 +43,10 @@ const router = createBrowserRouter([
       {
         path:'/auth/updateUser',
         element:<UpdateProfile></UpdateProfile>
+      },
+      {
+        path:'/auth/forgetPassword',
+        element:<ForgetPassword></ForgetPassword>
       },
     ]
   },

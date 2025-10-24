@@ -139,7 +139,6 @@ const Register = () => {
                             {
                                 error && <p className='text-red-600 text-sm'>{error}</p>
                             }
-                            <div><a className="link link-hover">Forgot password?</a></div>
                             <button className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Register </button>
                         </fieldset>
                     </form>
