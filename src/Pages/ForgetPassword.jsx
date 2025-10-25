@@ -23,7 +23,7 @@ const ForgetPassword = () => {
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
-                    <h1 className="text-xl font-bold text-center text-green-800">Reset Password ?</h1>
+                    <h1 className="text-xl font-bold text-center text-blue-900">Reset Password ?</h1>
                     <form onSubmit={handleReset}>
                         <fieldset className="fieldset">
                             {/* Email */}
@@ -39,7 +39,7 @@ const ForgetPassword = () => {
                             />
                             <button
                                 target='_blank'
-                                className="bg-green-600 text-white  font-semibold hover:bg-green-700 btn">Reset</button>
+                                className="bg-blue-900 text-white  font-semibold hover:bg-blue-800 btn">Reset</button>
 
                         </fieldset>
                     </form>

@@ -41,7 +41,7 @@ const Navbar = () => {
                         {links}
                     </ul>
                 </div>
-                <Link><h1 className='text-2xl font-bold text-blue-900'>Learn<span className='text-indigo-700'>Mate</span></h1></Link>
+                <Link to='/'><h1 className='md:text-2xl font-bold text-blue-900 hover:text-indigo-700'>Learn<span className='text-indigo-700 hover:text-blue-900'>Mate</span></h1></Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
@@ -55,9 +55,10 @@ const Navbar = () => {
                             <div className="">
                                 <div className="tooltip tooltip-bottom">
                                     <img
+                                    referrerPolicy="no-referrer"
                                         src={user.photoURL || ''}
                                         alt="user"
-                                        className='w-10 h-10 rounded-[100%] border border-gray-300' />
+                                        className='w-10 h-10 rounded-full border-2 border-blue-900 object-cover' />
                                     <div className="tooltip-content ">
                                         <div className="animate-bounce text-white  text-xl">{user.displayName}</div>
                                     </div>

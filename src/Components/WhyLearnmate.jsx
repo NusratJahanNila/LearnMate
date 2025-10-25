@@ -14,7 +14,7 @@ const WhyLearnmate = () => {
 
 
     return (
-        <div className="w-11/12 mx-auto p-10 bg-blue-50 rounded-lg">
+        <div className="w-11/12 mx-auto p-10 bg-blue-50 rounded-lg shadow-sm">
             <h2 className="text-3xl font-bold text-center mb-3  " data-aos="fade-down">
             <span className='text-blue-900'>Why</span> Choose LearnMate?
             </h2>

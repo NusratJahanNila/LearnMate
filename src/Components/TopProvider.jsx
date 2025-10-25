@@ -17,7 +17,7 @@ const TopProvider = () => {
 
 
   return (
-    <section className="w-11/12 mx-auto my-10 bg-blue-50 rounded-2xl p-10">
+    <section className="w-11/12 mx-auto my-10 bg-blue-50 rounded-2xl p-10 shadow-sm">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         <div data-aos="fade-right">
           <h2 className="text-3xl font-bold mb-4">

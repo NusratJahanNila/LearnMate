@@ -9,7 +9,7 @@ import { FaEyeSlash } from 'react-icons/fa';
 const Register = () => {
     // Navigate to home page
     const navigate = useNavigate();
-    console.log(navigate)
+    // console.log(navigate)
     // Show Password
     const [showPassword, setShowPassword] = useState(false);
     // Error for password validation
