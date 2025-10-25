@@ -7,6 +7,9 @@ Users can browse skills, view detailed information, and book learning sessions s
 
 Live URL: 
 
+shiny-eclair-a5f7e8.netlify.app
+
+
 -------------------------------
 
 Key Features:
