@@ -1,6 +1,5 @@
 import React, { use, } from 'react';
 import { Link, NavLink } from 'react-router';
-import logoImg from '../assets/logo.png'
 import { AuthContext } from './AuthContext';
 import toast from 'react-hot-toast';
 import { BounceLoader } from "react-spinners";
@@ -42,7 +41,7 @@ const Navbar = () => {
                         {links}
                     </ul>
                 </div>
-                <Link><img src={logoImg} alt="logo" className='w-15 ' /></Link>
+                <Link><h1 className='text-2xl font-bold text-blue-900'>Learn<span className='text-indigo-700'>Mate</span></h1></Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">

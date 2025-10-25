@@ -17,7 +17,7 @@ const HowItWorks = () => {
 
     return (
         <div className="w-11/12 mx-auto pb-15">
-            <h2 className="text-3xl font-bold text-center mb-3 " data-aos="fade-down"><span className='text-blue-700'>How</span> It Works</h2>
+            <h2 className="text-3xl font-bold text-center mb-3 " data-aos="fade-down"><span className='text-blue-900'>How</span> It Works</h2>
 
             <p className='text-center mb-5 text-gray-500' data-aos="fade-up" >
                 LearnMate makes learning and teaching easier than ever.<br />

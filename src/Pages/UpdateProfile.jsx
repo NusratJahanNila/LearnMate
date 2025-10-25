@@ -51,7 +51,7 @@ const UpdateProfile = () => {
                                 placeholder="Photo URL"
                                 className="w-full border border-gray-300 rounded-lg p-3 "
                             />
-                            <button className="bg-blue-600 text-white  font-semibold hover:bg-blue-700 btn">Update </button>
+                            <button className="bg-blue-900 text-white  font-semibold hover:bg-blue-800 btn">Update </button>
                         </fieldset>
                     </form>
                 </div>

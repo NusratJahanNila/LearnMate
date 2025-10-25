@@ -8,8 +8,8 @@ const Slider = ({skills}) => {
 
   return (
     <div className="w-11/12 mx-auto p-10 bg-blue-50 rounded-lg">
-      <h2 className="text-3xl font-bold text-center mb-6 text-blue-900">
-        Recommended Categories
+      <h2 className="text-3xl font-bold text-center mb-6">
+        Explore Our <span className=" text-blue-900">Categories</span>
       </h2>
 
       <Swiper
@@ -35,7 +35,7 @@ const Slider = ({skills}) => {
                 className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-                <h3 className="text-white text-xl font-semibold">{skill.skillName}</h3>
+                <h3 className="text-white text-xl font-semibold">{skill.category}</h3>
               </div>
             </div>
           </SwiperSlide>
