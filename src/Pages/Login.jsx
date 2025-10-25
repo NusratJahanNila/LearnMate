@@ -115,7 +115,7 @@ const Login = () => {
                         <FcGoogle />
                         Login with Google
                     </button>
-                    <p className='text-center'>Don't have an account? <Link to='/auth/register' className='text-blue-900 hover:underline font-semibold'>Register</Link></p>
+                    <p className='text-center'>Don't have an account? <Link to='/auth/register' className='text-blue-900 hover:underline font-semibold'>Sign Up</Link></p>
                 </div>
             </div>
         </div>

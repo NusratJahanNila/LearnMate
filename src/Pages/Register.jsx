@@ -97,7 +97,7 @@ const Register = () => {
         <div className="hero bg-base-200 min-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="card-body">
-                    <h1 className="text-2xl font-bold text-center text-blue-900">Register Here!</h1>
+                    <h1 className="text-2xl font-bold text-center text-blue-900">Signup  Here!</h1>
                     <form onSubmit={handleRegister}>
                         <fieldset className="fieldset">
                             {/* Name */}
@@ -142,7 +142,7 @@ const Register = () => {
                             {
                                 error && <p className='text-red-600 text-sm'>{error}</p>
                             }
-                            <button className="bg-blue-900 text-white  font-semibold hover:bg-blue-800 btn">Register </button>
+                            <button className="bg-blue-900 text-white  font-semibold hover:bg-blue-800 btn">Signup</button>
                         </fieldset>
                     </form>
                     <button onClick={handleGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5] hover:shadow-sm">

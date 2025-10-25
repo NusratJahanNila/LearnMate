@@ -1,6 +1,6 @@
 import React from 'react';
-import useSkills from '../Components/useSkills';
 import SkillDetailsCard from '../Components/SkillDetailsCard';
+import useSkills from '../Components/useSkills';
 
 const SkillDetails = () => {
     const {skills}=useSkills();
