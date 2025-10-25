@@ -2,7 +2,7 @@ import React, { use, useRef, useState } from 'react';
 import { FaEyeSlash } from 'react-icons/fa';
 import { FcGoogle } from 'react-icons/fc';
 import { IoMdEye } from 'react-icons/io';
-import { Link, useLocation, useNavigate } from 'react-router';
+import { Link, Navigate, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Components/AuthContext';
 import toast from 'react-hot-toast';
 
@@ -20,7 +20,10 @@ const Login = () => {
     const emailRef=useRef();
 
     // AuthContext
-    const { setUser, googleSignIn, loginWithEmailPassword ,setEmail} = use(AuthContext);
+    const {user, setUser, googleSignIn, loginWithEmailPassword ,setEmail} = use(AuthContext);
+    if(user){
+        return <Navigate to='/'></Navigate>
+    }
     // Login
     const handleLogin=(e)=>{
         e.preventDefault();
@@ -58,7 +61,7 @@ const Login = () => {
                 const user = result.user;
                 setUser(user);
                 toast.success('Successfully sign in with google!');
-                navigate('/');
+                navigate(`${location.state? location.state : '/'}`);
             }).catch((error) => {
                 // Handle Errors here.
                 const errorCode = error.code;

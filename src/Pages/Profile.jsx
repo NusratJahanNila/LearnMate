@@ -1,7 +1,6 @@
 import React, { use } from 'react';
 import { AuthContext } from '../Components/AuthContext';
 import { Link } from 'react-router';
-import { FaRegUserCircle } from 'react-icons/fa';
 
 const Profile = () => {
     // AuthContext
@@ -9,7 +8,7 @@ const Profile = () => {
     console.log(user)
     return (
         <div className='bg-gray-100 py-15'>
-            <div className="hero bg-blue-50 w-80  lg:w-5/12 mx-auto  shadow-sm rounded-lg lg:h-50">
+            <div className="hero bg-blue-50 w-80 lg:w-5/12 mx-auto  shadow-sm rounded-lg lg:h-50 ">
                 <div className="hero-content flex-col lg:gap-15 lg:flex-row">
                     {
                         user.photoURL && <img

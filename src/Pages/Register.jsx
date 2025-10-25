@@ -1,6 +1,6 @@
 import React, { use, useState } from 'react';
 import { FcGoogle } from 'react-icons/fc';
-import { Link, useNavigate } from 'react-router';
+import { Link, Navigate, useNavigate } from 'react-router';
 import { AuthContext } from '../Components/AuthContext';
 import toast from 'react-hot-toast';
 import { IoMdEye } from 'react-icons/io';
@@ -15,7 +15,10 @@ const Register = () => {
     // Error for password validation
     const [error, setError] = useState('')
     // AuthContext
-    const { createUser, setUser, googleSignIn ,upderUser} = use(AuthContext);
+    const {user, createUser, setUser, googleSignIn ,upderUser} = use(AuthContext);
+    if(user){
+        return <Navigate to='/'></Navigate>
+    }
 
     const handleRegister = (e) => {
         e.preventDefault();

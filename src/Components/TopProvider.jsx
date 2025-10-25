@@ -21,7 +21,7 @@ const TopProvider = () => {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         <div data-aos="fade-right">
           <h2 className="text-3xl font-bold mb-4">
-            👨🏻‍💼 Our Top <span className="text-blue-900 ">Contributors</span>
+            👨🏻‍💼 Our Top <span className="text-blue-900 ">Providers</span>
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
             Meet some of the amazing individuals who make our learning community
