@@ -36,7 +36,7 @@ const UpdateProfile = () => {
                     <form onSubmit={handleUpdateUser}>
                         <fieldset className="fieldset">
                             {/* Name */}
-                            <label className="label">Email</label>
+                            <label className="label">Name</label>
                             <input
                                 name='name'
                                 type="text"
@@ -44,7 +44,7 @@ const UpdateProfile = () => {
                                 className="w-full border border-gray-300 rounded-lg p-3 "
                             />
                             {/* PhotoURL */}
-                            <label className="label">Email</label>
+                            <label className="label">Photo URL</label>
                             <input
                                 name='photo'
                                 type="text"
