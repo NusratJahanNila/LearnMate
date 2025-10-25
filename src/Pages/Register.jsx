@@ -123,6 +123,7 @@ const Register = () => {
                                 type="email"
                                 className="input"
                                 placeholder="Email"
+                                required
                             />
                             {/* password */}
                             <div className="relative">
@@ -132,6 +133,7 @@ const Register = () => {
                                     type={showPassword ? 'text' : 'password'}
                                     className="input"
                                     placeholder="Password"
+                                    required
                                 />
                                 <button
                                     onClick={handleToggleShowPassword}
