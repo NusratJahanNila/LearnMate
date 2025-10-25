@@ -101,7 +101,7 @@ const Register = () => {
                     <form onSubmit={handleRegister}>
                         <fieldset className="fieldset">
                             {/* Name */}
-                            <label className="label">Email</label>
+                            <label className="label">Name</label>
                             <input
                                 name='name'
                                 type="text"
@@ -109,7 +109,7 @@ const Register = () => {
                                 placeholder="Name"
                             />
                             {/* PhotoURL */}
-                            <label className="label">Email</label>
+                            <label className="label">Photo URL</label>
                             <input
                                 name='photo'
                                 type="text"
